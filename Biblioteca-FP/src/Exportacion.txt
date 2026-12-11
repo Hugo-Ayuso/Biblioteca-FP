@@ -1,0 +1,1 @@
+Modulo v1.3: Exportacion del catalogo activada.
