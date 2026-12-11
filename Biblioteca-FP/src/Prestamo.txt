@@ -1,0 +1,3 @@
+Modulo v1.2: Registro de prestamos y devoluciones activado.
+
+Opciones de menu: 1. Prestar libro | 2. Devolver libro
