@@ -1,1 +1,3 @@
 Busqueda por titulo y autor - v1.1
+
+Integrada en el menu principal
