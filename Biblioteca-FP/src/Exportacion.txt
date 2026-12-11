@@ -1,0 +1,3 @@
+Modulo v1.3: Exportacion del catalogo activada.
+
+Opcion de menu: 3. Exportar catalogo
