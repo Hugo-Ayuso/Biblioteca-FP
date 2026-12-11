@@ -1,0 +1,1 @@
+Modulo v1.2: Registro de prestamos y devoluciones activado.
